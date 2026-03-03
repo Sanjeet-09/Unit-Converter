@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Unit Converter</string>
+    <string name="enter_the_unit_in_kg">Enter the Unit in KG</string>
+</resources>
